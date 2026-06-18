@@ -1,0 +1,13 @@
+# runtime / state — never publish
+.pi-agent-container/
+*.log
+*.pid
+# model weights — never commit
+*.gguf
+*.safetensors
+*.bin
+# secrets
+auth.json
+.env
+secrets.env
+*.token

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.local.qwen-llama-server</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/llama-server</string>
+    <string>--model</string>
+    <string>/Users/YOUR_USER/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-GGUF/snapshots/<SNAPSHOT_HASH>/Qwen3.6-35B-A3B-UD-Q6_K.gguf</string>
+    <string>--mmproj</string>
+    <string>/Users/YOUR_USER/.cache/huggingface/hub/models--unsloth--Qwen3.6-35B-A3B-GGUF/snapshots/<SNAPSHOT_HASH>/mmproj-BF16.gguf</string>
+    <string>--alias</string>
+    <string>qwen3.6-35b-a3b</string>
+    <string>--host</string>
+    <string>0.0.0.0</string>
+    <string>--port</string>
+    <string>8080</string>
+    <string>--ctx-size</string>
+    <string>32768</string>
+    <string>--flash-attn</string>
+    <string>on</string>
+    <string>-ngl</string>
+    <string>999</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/YOUR_USER/Developer/Local LLM</string>
+
+  <key>StandardOutPath</key>
+  <string>/Users/YOUR_USER/Developer/Local LLM/qwen-server.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/YOUR_USER/Developer/Local LLM/qwen-server.err.log</string>
+
+  <key>RunAtLoad</key>
+  <true/>
+
+  <key>KeepAlive</key>
+  <true/>
+</dict>
+</plist>
